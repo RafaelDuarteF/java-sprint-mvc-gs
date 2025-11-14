@@ -100,6 +100,12 @@ API RESTful em Java com Spring Boot que apoia planos de upskilling e reskilling 
 - `@RestControllerAdvice` centraliza mensagens amigaveis (400, 404, 422, 500).
 - Duplicidades (email de usuario ou nome de trilha) retornam 422.
 
+## Documentacao OpenAPI
+
+- Swagger UI em `http://localhost:8080/swagger-ui/index.html` com resumo de cada endpoint, retornos e modelos.
+- Esquema JSON em `http://localhost:8080/v3/api-docs` para integracao com outras plataformas.
+- Agrupamento "Plataforma" cobre todos os recursos sob `/api/**`.
+
 ## Seeds e banco de dados
 
 - Arquivo `src/main/resources/data.sql` popula competencias-chave (IA, Ciencia de Dados, Empatia, Colaboracao), trilhas mapeadas e matriculas iniciais.
