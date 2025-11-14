@@ -1,5 +1,11 @@
 # Global Solution 2025 - Upskilling Platform API
 
+### Grupo:
+
+Rafael Duarte de Freitas - 558644 <br>
+Rafael Gaspar Bragança Martins - 557228<br>
+Pedro Almeida e Camacho - 556831
+
 API RESTful em Java com Spring Boot que apoia planos de upskilling e reskilling alinhados ao "Futuro do Trabalho" (2030+). A plataforma promove competencias ligadas aos ODS 4 (Educacao de Qualidade), 8 (Trabalho Decente), 9 (Inovacao) e 10 (Reducao das Desigualdades), fornecendo trilhas e matriculas conectadas a tecnologias emergentes e soft skills humanizadas.
 
 ## Tecnologias
